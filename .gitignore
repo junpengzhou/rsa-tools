@@ -1,0 +1,57 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo generated files
+# Keep Cargo.lock for applications; uncomment the following line for libraries.
+# Cargo.lock
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+.fleet/
+
+# IDE - Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# AI coding assistants
+.copilot/
+.cursor/
+.cursorignore
+.claude/
+.aider*
+.continue/
+.windsurf/
+.tabby/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
